@@ -6,21 +6,43 @@
 @media(max-width:720px){#profile{min-height:0;grid-template-columns:1fr;padding:20px 0;gap:10px}.cover-copy h1{font-size:clamp(42px,10vw,67px);margin:10px 0}.cover-copy h1 br{display:none}.cover-copy p{font-size:14px}.entry{margin-top:10px}#proofs{height:205px;aspect-ratio:auto;max-width:440px;width:100%;margin:auto}.plate img{height:77px}.plate:nth-of-type(3){top:41%}.chapter-nav{gap:5px;font-size:11px;flex-wrap:wrap}.chapter-nav nav{gap:8px}.chapter-nav strong{font-size:12px}.chap{grid-template-columns:1fr;gap:14px;scroll-margin-top:72px}.chap p{margin:7px 0}.chap h2{margin:8px 0}.lab{padding:9px}.lab button{min-height:38px;padding:5px 8px}.railPair .stagePic{height:195px}.readout{letter-spacing:0}.ribbon{gap:5px}.echoFrame{gap:6px;padding:6px}}
 @media(prefers-reduced-motion:reduce){.lab,.plate{transform:none!important}.plate,.stagePic>img{transition:none}}
 @media print{#profile{min-height:0;display:block;padding:5mm 0}.cover-copy h1{font-size:28pt}.cover-copy h1 br{display:none}#proofs,#journal,.entry,.idxHead,.skillTags{display:none}.layout{margin:0}.cover-copy p{font-size:10pt}}
-#lead{padding:clamp(25px,5vw,70px) 0 15px}.identity{position:relative}.identity small,.path-title small,.verb-list small,.thread-meter,.lead-foot{font:12px/1.55 monospace;letter-spacing:.06em}.identity h1{font:550 clamp(42px,7.6vw,106px)/1.07 var(--serif);letter-spacing:-.07em;margin:10px 0 18px}.identity p{font-size:clamp(15px,1.5vw,20px);line-height:1.65}.identity>a{position:absolute;right:0;bottom:0}.verb-list{margin-top:26px;position:relative}.verb-list button{padding:13px 4px;display:flex;align-items:center;width:100%;border:0;border-top:1px solid var(--edge);background:transparent;color:var(--ink);gap:24px;text-align:left}.verb-list button:last-of-type{border-bottom:1px solid var(--edge)}.verb-list small{min-width:190px}.verb-list b{font:550 clamp(22px,3.3vw,48px)/1.35 var(--serif)}.verb-list em{margin-left:auto;font-style:normal;color:var(--rust)}.verb-list button:is(:hover,:focus-visible){color:var(--rust)}#glimpse{position:absolute;pointer-events:none;right:6%;top:-75px;width:min(19vw,245px);padding:5px;background:#fffaf0;box-shadow:1px 6px 18px #32271726;opacity:0;transition:opacity .32s,transform .24s ease-out}#glimpse.visible{opacity:1}#glimpse img{display:block;width:100%;height:100px;object-fit:cover}#glimpse span{font-size:11px}.lead-foot,.thread-meter,.path-title{display:flex;gap:12px;align-items:center;justify-content:space-between}.lead-foot{padding-top:10px}.lead-foot a,.identity a,.path-title a,.thread-meter a{text-underline-offset:4px;color:inherit}
-#passage{height:190svh;margin:16px 0 35px;--p:0}#pinboard{position:sticky;top:0;background:var(--paper);padding:12px 0}.path-title h2{margin:0 auto 0 0;font:550 clamp(18px,3vw,42px)/1.4 var(--serif)}.path-title a{font-size:13px}#film{position:relative;height:clamp(275px,60svh,610px);overflow:hidden;background:#172822;margin:10px 0}.scene{position:absolute;inset:0;overflow:hidden}.scene img{width:100%;height:100%;object-fit:cover;display:block}.scene.to img{object-fit:contain;background:#d7d3c8}.scene.to{clip-path:inset(0 0 0 calc(100% - 100% * var(--p)))}.scene>div{position:absolute;bottom:5%;background:#fffaf1f2;padding:10px 15px;max-width:43%}.scene.from>div{left:3%;opacity:clamp(0,calc(3 - 3 * var(--p)),1)}.scene.to>div{right:3%}.scene h3{font:550 clamp(19px,2.4vw,34px)/1.2 var(--serif);margin:2px 0}.scene p{font-size:14px}.thread-meter i{height:2px;flex:1;background:linear-gradient(90deg,var(--rust) calc(100% * var(--p)),var(--edge) 0)}#journal{margin-top:25px}
-@media(max-width:720px){.identity>a{position:static;display:inline-block;margin-top:8px}.verb-list button{display:grid;gap:1px;grid-template-columns:1fr auto}.verb-list small{grid-column:1/-1}.verb-list b{font-size:23px}#glimpse{right:4%;width:135px;top:-110px}.scene>div{padding:7px;max-width:45%}.scene p{font-size:12px}.path-title small{display:none}}
-@media(prefers-reduced-motion:reduce){#glimpse{transition:none}#passage{height:auto}.scene.to{clip-path:inset(0 0 0 50%)}.scene.from>div{opacity:1}}
-@media print{#lead{padding:4mm 0}.identity h1{font-size:25pt}.verb-list,.lead-foot,#passage,.identity a{display:none}.identity p{font-size:10pt}}
+#atlas{height:280svh;position:relative;--accent:#a23a26}
+.atlas-pin{position:sticky;top:0;background:var(--paper);padding-block:clamp(8px,2vh,22px);color:var(--ink)}
+.atlas-heading,.atlas-foot,#atlasCaption{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.atlas-heading{border-bottom:1px solid var(--ink);padding-bottom:12px}
+.atlas-heading h1{font:550 clamp(30px,5vw,76px)/1.12 var(--serif);letter-spacing:-.06em;margin:4px 0}
+.atlas-heading small,.atlas-foot,#atlasCaption,.atlas-heading p{font:12px/1.55 monospace}
+.atlas-body{display:grid;grid-template-columns:1fr 1.55fr;gap:3%;padding:15px 0}
+#roles{display:grid}#roles button{display:flex;align-items:baseline;gap:12px;background:transparent;color:inherit;text-align:left;padding:clamp(8px,1.8vh,23px) 0;border:0;border-bottom:1px solid var(--edge);font:500 clamp(18px,2.1vw,34px)/1.35 var(--serif)}
+#roles button small{font:11px monospace}#roles button[aria-pressed=true]{color:var(--accent)}#roles button[aria-pressed=true] small:after{content:' ━'}
+#atlasBio{font-size:clamp(13px,1.15vw,17px);line-height:1.65;max-width:34em;margin-top:14px}
+#atlasFrame{position:relative;isolation:isolate;overflow:hidden;height:clamp(250px,53svh,620px);background:#d9d6c9}
+#atlasPhoto{width:100%;height:100%;object-fit:cover;display:block;transform:scale(var(--scale,1))}
+#atlasTools{position:absolute;inset:0}#atlasCaption{padding:8px 0;color:#404a42;min-height:32px}
+.atlas-foot{border-top:1px solid var(--edge);padding:8px 0}.atlas-foot a{color:inherit}.atlas-foot progress{height:3px;flex:1;accent-color:var(--accent)}
+#atlasTools button,#atlasTools select{background:#fff9ed;color:#262c28;border:1px solid #555b50;padding:6px 10px;font:13px/1.35 sans-serif;border-radius:3px}
+#atlasTools .location{position:absolute;border-radius:18px;transform:translate(-50%,-50%)}#atlasTools button[aria-pressed=true]{color:white;background:#733826}
+#atlasTools .toolshelf{position:absolute;bottom:10px;left:10px;right:10px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+#peek{position:absolute;right:3%;top:4%;width:43%;height:42%;object-fit:cover;border:3px solid #fff8e9;box-shadow:0 2px 10px #2224}
+#atlasLoupe{position:absolute;width:110px;height:110px;border-radius:50%;border:2px solid white;pointer-events:none;transform:translate(-50%,-50%)}
+#comparePlate{position:absolute;inset:0 0 48px;background:#e6e1d4}#comparePlate img{position:absolute;width:100%;height:100%;object-fit:contain;background:#e6e1d4}
+#comparePlate i{position:absolute;top:0;bottom:0;width:2px;background:var(--accent);pointer-events:none}
+#comparePlate input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+#comparePlate:focus-within{outline:3px solid var(--accent);outline-offset:-3px}
+#atlasTools textarea{width:min(270px,80%);background:#fff9ec;color:#292e2c;border:1px solid #70655c;padding:10px;resize:none;font:15px/1.5 sans-serif}
+#atlasTools output{display:block;background:#fff9ec;color:#292e2c;padding:10px;max-width:80%;overflow-wrap:anywhere}
+@media(max-width:720px){.atlas-heading{align-items:end}.atlas-heading p{font-size:10px}.atlas-body{display:flex;flex-direction:column;gap:7px;padding:6px 0}#roles{grid-template-columns:1fr 1fr;gap:0 8px}#roles button{font-size:16px;padding:5px 0;gap:5px}#atlasBio{margin:5px 0;min-height:3.2em}#atlasFrame{height:clamp(165px,35svh,390px)}#atlasCaption,.atlas-foot{font-size:11px}#atlasTools select{max-width:43%;padding:4px}.atlas-foot progress{min-width:20px;width:30px}}
+@media(max-height:490px){#atlas{height:auto}.atlas-pin{position:static}}
+@media print{#atlas{height:auto}.atlas-pin{position:static}.atlas-body,.atlas-foot{display:none}}
+.map-trace{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.map-trace path{fill:none;stroke:#b5442c;stroke-width:1;stroke-dasharray:1;stroke-dashoffset:var(--draw,.85);transition:stroke-dashoffset .55s ease}
+.window-spread{position:absolute;pointer-events:none;right:3%;top:3%;width:30%;height:20%}.window-spread img{position:absolute;top:0;right:0;width:35%;height:100%;object-fit:contain;background:#f1eddf;border:1px solid #c5ba9b;transform:translateX(calc(-1 * var(--slot) * (5% + 31% * var(--fan,0)))) rotate(calc((3 - var(--slot)) * var(--fan,0) * 2deg));transform-origin:bottom center}
+@media(prefers-reduced-motion:reduce){.map-trace path{transition:none}.window-spread img{transform:translateX(calc(-30% * var(--slot)))}}
 </style></head><body><div class="wrap"><header class="top"><b class="mark">WS</b><button class="print" onclick="window.print()">打印简历</button></header>
-<main><div id="lead"><div class="identity"><small>WS　/　个人简历</small><h1>空间与交互设计</h1><p>香港岭南大学 · 艺术科技与商业硕士在读<br>环境设计背景，实践跨越空间、城市文创与交互原型。</p><a href="#education">直接阅读简历 ↘</a></div>
-<div class="verb-list" aria-label="选择履历线索">
-<button data-path="0"><small>维意定制　/　设计师助理</small><b>从现场量房到施工图</b><em>↗</em></button>
-<button data-path="1"><small>儿童友好广场　/　研究与设计</small><b>从现场观察到体验设计</b><em>↗</em></button>
-<div id="glimpse" aria-hidden="true"><img alt=""><span></span></div></div>
-<div class="lead-foot"><span>悬停查看材料 · 点选展开</span><a href="#passage">沿履历向下 ↓</a></div></div>
-<div id="passage"><div id="pinboard"><div class="path-title"><small>履历线索</small><h2 id="threadTitle"></h2><a href="#education">跳至简历 ↘</a></div>
-<div id="film"><div class="scene from"><img alt=""><div><time></time><h3></h3><p></p></div></div><div class="scene to"><img alt=""><div><time></time><h3></h3><p></p></div></div></div>
-<div class="thread-meter"><span>随滚动对照两段经历</span><i></i><a href="#education">继续阅读 ↓</a></div></div></div>
+<main><section id="atlas" aria-label="交互简历"><div class="atlas-pin">
+<div class="atlas-heading"><div><small>WS　／　个人简历</small><h1>空间与交互设计</h1></div><p>香港岭南大学 · 艺术科技与商业硕士在读<br>环境设计背景</p></div>
+<div class="atlas-body"><div id="atlasCopy"><div id="roles" aria-label="探索经历"></div><p id="atlasBio"></p></div><div class="atlas-board"><div id="atlasFrame"><img id="atlasPhoto" alt=""><div id="atlasTools"></div></div><div id="atlasCaption"></div></div></div>
+<div class="atlas-foot"><span>滚动切换经历 ↑↓</span><progress id="journey" max="1" value="0" aria-label="履历进度"></progress><a href="#education">阅读完整简历 ↘</a></div>
+</div></section>
 <h2 class="idxHead">简历索引</h2><div class="layout"><nav class="side" aria-label="简历目录"><a href="#education">教育背景</a><a href="#experience">实习经历</a><a href="#projects">项目经历</a><a href="#campus">校园经历</a><a href="#skills">技能与语言</a></nav><div>
 <section id="education"><h2>教育背景</h2><article><div class="row"><h3>香港岭南大学</h3><time>2026.09 — 2027（预计）</time></div><p>艺术科技与商业 · 硕士在读</p></article><article><div class="row"><h3>广东东软学院</h3><time>2021.09 — 2025.07</time></div><p>环境设计</p></article></section>
 <section id="experience"><h2>实习经历</h2><div class="row"><h3>维意定制</h3><time>2024.07 — 2024.09</time></div><p class="role">设计师助理</p><p>参与客户需求沟通与现场量房，协助推进定制家具方案。制作住宅效果图、绘制 CAD 施工图，用于方案沟通与成果呈现。</p></section>
@@ -89,23 +111,44 @@ function markSection(){
   links.forEach(a=>{if(a.hash==='#'+current.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
 }
 addEventListener('scroll',markSection,{passive:true});markSection();
-const paths=[
- {title:'把想法落实到尺寸与材料',a:['room','2024 · 维意定制','现场量房与施工图','协助方案沟通，制作住宅效果图。','住宅定制效果图'],b:['hand','2026 · 窗映香港','21 张正交线稿','以固定比例推敲窗框、窗芯与配件。','三角窗的手持尺度']},
- {title:'从人的需要出发',a:['plan','2024–2025 · 儿童友好广场','观察儿童如何使用空间','用五感线索串联入口、路径与剧场。','儿童友好广场总平面'],b:['pick','2026 · 共情回音谷','为回应保留选择','设计匿名心事的投递、拾取与反馈流程。','拾取心事界面']}
+const atlasRoot=document.querySelector('#atlas'), atlasTools=document.querySelector('#atlasTools'), atlasPhoto=document.querySelector('#atlasPhoto'), atlasCaption=document.querySelector('#atlasCaption');
+const records=[
+ ['儿童友好广场','研究与设计 · 以五感线索串联入口、路径与环形剧场。','plan','悬停或轻点图上位置，查看场景'],
+ ['维意定制实习','设计师助理 · 参与现场量房与方案沟通，制作住宅效果图及 CAD 施工图。','room','住宅效果图 · 移动或轻点图像放大局部'],
+ ['窗映香港','设计主导 · 七款窗景、21 张正交线稿、28 张配件效果图。中国礼物香港赛区一等奖。','hand','选两款窗型，左右拖动图面比较'],
+ ['共情回音谷','设计主导 · 将匿名投递、拾取与有限回应做成可操作的网页原型。','write','现场模拟 · 输入内容仅在本页临时展示']
 ];
-const passage=document.querySelector('#passage'),glimpse=document.querySelector('#glimpse'),verbs=[...document.querySelectorAll('.verb-list button')];
-function setPath(i){
- const path=paths[i];document.querySelector('#threadTitle').textContent=path.title;
- [path.a,path.b].forEach((s,j)=>{const scene=document.querySelectorAll('.scene')[j];scene.querySelector('img').src=images[s[0]];scene.querySelector('img').alt=s[4];['time','h3','p'].forEach((tag,k)=>scene.querySelector(tag).textContent=s[k+1])});
- verbs.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+let shown=-1,scrollChapter=0;
+const shelf=()=>{const n=el('div','toolshelf');atlasTools.append(n);return n};
+function tab(parent,label,action){const b=el('button','',label);parent.append(b);b.onclick=action;return b}
+function explorePlan(){
+ const route=document.createElementNS('http://www.w3.org/2000/svg','svg');route.setAttribute('viewBox','0 0 100 100');route.setAttribute('preserveAspectRatio','none');route.setAttribute('aria-hidden','true');route.classList.add('map-trace');route.innerHTML='<path d="M43 76 Q38 71 40 68 T38 61 L35 55" pathLength="1"/>';atlasTools.append(route);
+ const peek=photograph('entry','入口林荫道');peek.id='peek';atlasTools.append(peek);
+ const points=places.map((name,i)=>{const b=tab(atlasTools,name,()=>pick(i));b.className='location';b.style.left=i?'35%':'43%';b.style.top=i?'55%':'76%';b.onpointermove=e=>{if(e.pointerType==='mouse')pick(i)};b.onfocus=()=>pick(i);return b});
+ function pick(i){route.style.setProperty('--draw',i?'0':'0.85');peek.src=images[i?'theatre':'entry'];peek.alt=places[i];points.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))}
+ pick(0)
 }
-function preview(i){setPath(i);const a=paths[i].a;glimpse.firstElementChild.src=images[a[0]];glimpse.lastElementChild.textContent=a[4];glimpse.classList.add('visible')}
-verbs.forEach((b,i)=>{
- b.onpointerenter=e=>{if(e.pointerType==='mouse')preview(i)};
- b.onpointermove=e=>{if(e.pointerType==='mouse'){const r=b.getBoundingClientRect();glimpse.style.transform='translate('+((e.clientX-r.left)/r.width*24-12)+'px,'+((e.clientY-r.top)/r.height*12-6)+'px)'}};
- b.onpointerleave=()=>glimpse.classList.remove('visible');b.onfocus=()=>preview(i);b.onblur=()=>glimpse.classList.remove('visible');
- b.onclick=()=>{setPath(i);glimpse.classList.remove('visible');passage.scrollIntoView();document.querySelector('#pinboard').setAttribute('tabindex','-1');document.querySelector('#pinboard').focus({preventScroll:true});updatePassage()}
-});
-function updatePassage(){const r=passage.getBoundingClientRect(),range=Math.max(1,r.height-document.querySelector('#pinboard').offsetHeight);passage.style.setProperty('--p',Math.min(1,Math.max(0,-r.top/range)))}
-setPath(0);addEventListener('scroll',updatePassage,{passive:true});addEventListener('resize',updatePassage);updatePassage();
+function exploreRoom(){
+ const loupe=el('div');loupe.id='atlasLoupe';loupe.hidden=true;atlasTools.append(loupe);
+ const tabs=shelf();const buttons=roomNames.map((name,i)=>tab(tabs,name,()=>selectRoom(i)));
+ function selectRoom(i){atlasPhoto.src=images[roomKeys[i]];atlasPhoto.alt=nameForRoom(i);loupe.hidden=true;buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))}
+ function nameForRoom(i){return roomNames[i]+'效果图'}
+ function inspect(e){if(e.target!==atlasTools){loupe.hidden=true;return}const box=atlasTools.getBoundingClientRect(),x=e.clientX-box.left,y=e.clientY-box.top,z=1.85,s=Math.max(box.width/atlasPhoto.naturalWidth,box.height/atlasPhoto.naturalHeight);if(!Number.isFinite(s))return;const w=atlasPhoto.naturalWidth*s,h=atlasPhoto.naturalHeight*s;Object.assign(loupe.style,{left:x+'px',top:y+'px',backgroundImage:'url('+atlasPhoto.src+')',backgroundSize:w*z+'px '+h*z+'px',backgroundPosition:(55-(x+(w-box.width)/2)*z)+'px '+(55-(y+(h-box.height)/2)*z)+'px'});loupe.hidden=false}
+ atlasTools.onpointermove=e=>{if(e.pointerType==='mouse')inspect(e)};atlasTools.onclick=inspect;atlasTools.onpointerleave=()=>loupe.hidden=true;selectRoom(0)
+}
+function exploreWindows(){
+ const plate=el('div');plate.id='comparePlate';atlasTools.append(plate);const right=photograph('w2',names[2]),left=photograph('w0',names[0]),line=el('i'),slider=el('input');slider.type='range';slider.value=50;slider.setAttribute('aria-label','窗型对比分界');plate.append(right,left,line,slider);
+ function reveal(){left.style.clipPath='inset(0 '+(100-slider.value)+'% 0 0)';line.style.left=slider.value+'%'}slider.oninput=reveal;reveal();
+ const spread=el('div','window-spread');spread.setAttribute('aria-hidden','true');names.forEach((name,i)=>{const sample=photograph('w'+i,'');sample.style.setProperty('--slot',i);spread.append(sample)});atlasTools.append(spread);
+ const closeSpread=()=>{spread.hidden=true};plate.onpointerdown=closeSpread;slider.onfocus=closeSpread;
+ const slots=shelf();[left,right].forEach((img,k)=>{const sel=el('select');sel.setAttribute('aria-label',k?'右侧窗型':'左侧窗型');names.forEach((name,i)=>sel.add(new Option((k?'右 · ':'左 · ')+name,i)));sel.value=k?2:0;sel.onchange=()=>{closeSpread();img.src=images['w'+sel.value];img.alt=names[sel.value]};slots.append(sel)})
+}
+let note='',echoPhase=0;
+function exploreEcho(){atlasTools.replaceChildren();const s=shelf();atlasPhoto.src=images[['write','pick','record'][echoPhase]];
+ if(echoPhase===0){const field=el('textarea');field.rows=2;field.maxLength=90;field.placeholder='写一句，或使用示例';field.setAttribute('aria-label','演示心事');field.value=note;field.oninput=()=>note=field.value;s.append(field);tab(s,'投递',()=>{echoPhase=1;exploreEcho()})}
+ else{const card=el('output','',echoPhase===1?(note.trim()||'明天第一次做汇报，有点紧张。'):'收到回应 · 有人在听。');s.append(card);tab(s,echoPhase===1?'回应「有人在听」':'再写一张',()=>{echoPhase=(echoPhase+1)%3;if(!echoPhase)note='';exploreEcho()})}}
+const roleButtons=records.map((entry,i)=>{const b=tab(document.querySelector('#roles'),entry[0],()=>showRecord(i));b.prepend(el('small','',String(i+1).padStart(2,'0')));b.onpointermove=e=>{if(e.pointerType==='mouse')showRecord(i)};b.onfocus=()=>showRecord(i);return b});
+function showRecord(i){if(shown===i)return;shown=i;const entry=records[i];atlasTools.replaceChildren();atlasTools.onclick=atlasTools.onpointermove=atlasTools.onpointerleave=null;atlasPhoto.src=images[entry[2]];atlasPhoto.alt=entry[0];atlasCaption.textContent=entry[3];document.querySelector('#atlasBio').textContent=entry[1];roleButtons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));[explorePlan,exploreRoom,exploreWindows,exploreEcho][i]()}
+function trackAtlas(){const rect=atlasRoot.getBoundingClientRect(),range=Math.max(1,rect.height-atlasRoot.firstElementChild.offsetHeight),p=Math.min(1,Math.max(0,(atlasRoot.offsetTop-rect.top)/range)),i=Math.min(3,Math.floor(p*4));document.querySelector('#journey').value=p;if(i!==scrollChapter){scrollChapter=i;showRecord(i)}atlasTools.style.setProperty('--fan',String(Math.max(0,Math.min(1,(p-.50)*5))));atlasPhoto.style.setProperty('--scale',shown===1||matchMedia('(prefers-reduced-motion:reduce)').matches?'1':String(1+.06*(p*4%1)))}
+showRecord(0);trackAtlas();addEventListener('scroll',trackAtlas,{passive:true});addEventListener('resize',trackAtlas)
 </script></body></html>
